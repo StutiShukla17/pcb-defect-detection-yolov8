@@ -47,3 +47,11 @@ These results represent the initial training and evaluation stage. Further impro
 - Working with image datasets and annotations.
 - Applying OpenCV and Python to visual inspection.
 - Understanding model evaluation metrics.
+
+## Prediction Result
+
+The YOLOv8 model detects missing-hole defects
+and highlights their locations using bounding boxes
+with confidence scores.
+
+![PCB Missing Hole Detection](results/pcb_missing_hole_prediction.jpg)
